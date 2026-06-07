@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "venkat-call-agent": {
+      "command": "python",
+      "args": ["mcp_server/server.py"],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}
